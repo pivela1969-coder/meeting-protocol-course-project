@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Протокол встречи — уточнение запуска каталога</title>
+  <style>
+    :root { color-scheme: light; --ink:#17243a; --muted:#5a687a; --line:#dce4ec; --paper:#fff; --wash:#f3f6fa; --accent:#176b74; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--wash); color:var(--ink); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { max-width:900px; margin:32px auto; padding:36px 44px; background:var(--paper); border:1px solid var(--line); border-radius:14px; box-shadow:0 12px 35px #24364e0d; }
+    h1 { margin:0 0 8px; font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.2; }
+    h2 { margin:34px 0 12px; font-size:1.18rem; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p { margin:9px 0; }
+    ul,ol { margin:9px 0; padding-left:1.4rem; }
+    li { margin:8px 0; }
+    .eyebrow { color:var(--accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.75rem; }
+    .meta { color:var(--muted); margin:0 0 22px; }
+    .note { border-left:4px solid var(--accent); background:#edf7f6; padding:12px 16px; border-radius:0 8px 8px 0; }
+    .table-wrap { overflow-x:auto; }
+    table { border-collapse:collapse; width:100%; min-width:630px; }
+    th,td { text-align:left; vertical-align:top; border-bottom:1px solid var(--line); padding:11px 12px; }
+    th { background:#eaf0f5; font-size:.9rem; }
+    tbody tr:nth-child(even) { background:#fafcfe; }
+    .source { color:var(--muted); white-space:nowrap; font-size:.88rem; }
+    .unknown { font-weight:600; color:#8a5018; }
+    footer { border-top:1px solid var(--line); margin-top:32px; padding-top:14px; color:var(--muted); font-size:.88rem; }
+    @media (max-width:650px) { main { margin:0; padding:26px 20px; border:0; border-radius:0; } }
+    @media print { body { background:#fff; } main { margin:0; padding:0; max-width:none; border:0; box-shadow:none; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Протокол встречи</div>
+    <h1>Уточнение запуска каталога</h1>
+    <p class="meta">Встреча 2 · Дата встречи: <span class="unknown">[УТОЧНИТЬ]</span> · Участники: Координатор и Дизайнер (Другая-встреча.md, B1)</p>
+  </header>
+
+  <section aria-labelledby="summary">
+    <h2 id="summary">Краткий итог</h2>
+    <p>Перед возвращением к дате запуска решено проверить карточки трёх товаров. Предложенную дату 20 марта 2026 года отклонили; новую дату не утвердили. Оплату печати обсудили, но сумму и разрешение на оплату не согласовали — платить пока нельзя. <span class="source">Другая-встреча.md, B2–B4, B7</span></p>
+    <p class="note">Протокол подготовлен по текстовым заметкам. Аудиозаписи нет; дата встречи не указана. <span class="source">Другая-встреча.md, вводная часть</span></p>
+  </section>
+
+  <section aria-labelledby="decisions">
+    <h2 id="decisions">Принятые решения</h2>
+    <ol>
+      <li>Сначала проверить карточки трёх товаров, затем вернуться к дате запуска. <span class="source">Другая-встреча.md, B4</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="tasks">
+    <h2 id="tasks">Задачи</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Действие</th><th>Ответственный</th><th>Срок</th><th>Основание</th></tr></thead>
+        <tbody>
+          <tr><td>Проверить карточки трёх товаров.</td><td class="unknown">[УТОЧНИТЬ]</td><td class="unknown">[УТОЧНИТЬ]</td><td>Другая-встреча.md, B4, B8</td></tr>
+          <tr><td>Подготовить два варианта обложки.</td><td>Дизайнер</td><td>К пятнице; календарная дата <span class="unknown">[УТОЧНИТЬ]</span></td><td>Другая-встреча.md, B5</td></tr>
+          <tr><td>Проверить обложки после получения.</td><td>Координатор</td><td class="unknown">[УТОЧНИТЬ]</td><td>Другая-встреча.md, B6</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="questions">
+    <h2 id="questions">Открытые вопросы</h2>
+    <ul>
+      <li>Кто проверит карточки трёх товаров и в какой срок? <span class="source">Другая-встреча.md, B8</span></li>
+      <li>Какова календарная дата пятницы для подготовки обложек? Дата встречи не указана. <span class="source">Другая-встреча.md, вводная часть, B5</span></li>
+      <li>Какой срок проверки обложек после получения? <span class="source">Другая-встреча.md, B6</span></li>
+      <li>Какую дату запуска утвердить после проверки карточек? <span class="source">Другая-встреча.md, B3–B4</span></li>
+      <li>Какова сумма оплаты печати и будет ли выдано разрешение на оплату? До согласования платить нельзя. <span class="source">Другая-встреча.md, B7</span></li>
+    </ul>
+  </section>
+
+  <footer>Источник: «Другая-встреча.md», текстовые заметки вымышленной учебной встречи.</footer>
+</main>
+</body>
+</html>
